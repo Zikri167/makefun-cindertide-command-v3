@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cindertide Command — Turn-Based Tactics</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">◆</span><div><h1>Cindertide Command</h1><p>Dusk-isle tactics · hold the ember tide</p></div></div>
+    <div id="objective"><span>OBJECTIVE</span><strong id="objective-text">Rout the Cinder Court</strong><em id="objective-sub"></em></div>
+    <div id="top-actions">
+      <button id="btn-threat" title="Enemy threat overlay (T)">Threat</button>
+      <button id="btn-undo" title="Undo move (U)">Undo</button>
+      <button id="btn-mute" title="Mute (M)">♪ On</button>
+      <button id="btn-help" title="Help / pause (H)">Help</button>
+      <button id="btn-wait" class="primary" title="Wait / end activation (Space)">Wait ⏎</button>
+    </div>
+  </header>
+  <section id="turnstrip" aria-label="Turn order"></section>
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="940" height="548"></canvas>
+      <div id="board-banner" hidden></div>
+    </section>
+    <aside id="side">
+      <section id="unit-card" class="panel"></section>
+      <section id="forecast" class="panel"></section>
+      <section id="terrain-card" class="panel"></section>
+      <section id="log" class="panel"></section>
+    </aside>
+  </main>
+  <div id="overlay" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
